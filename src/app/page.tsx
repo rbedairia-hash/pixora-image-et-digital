@@ -3,7 +3,7 @@ import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { SectionHeader } from '@/components/ui/section-header';
 import { Carousel3D } from '@/components/home/Carousel3D';
-import { CheckCircle2, TrendingUp, ShieldCheck, Target } from 'lucide-react';
+import { CheckCircle2, TrendingUp, ShieldCheck, Target, MapPin } from 'lucide-react';
 
 export default function Home() {
   return (
@@ -12,33 +12,45 @@ export default function Home() {
       <section className="relative min-h-[95vh] flex items-center px-6 lg:px-12 py-20 overflow-hidden premium-bg-hero">
         <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <div className="animate-reveal [animation-delay:200ms]">
+            <div className="flex items-center gap-2 mb-6 text-[#C6FF00] font-bold text-sm uppercase tracking-widest bg-[#C6FF00]/10 w-fit px-4 py-1.5 rounded-full border border-[#C6FF00]/20">
+              <MapPin size={16} />
+              <span>Studio digital Haute-Loire</span>
+            </div>
+            
             <h1 className="text-6xl md:text-7xl lg:text-8xl font-headline font-bold text-white mb-8 leading-[1.05] tracking-tight">
-              Structurer votre <span className="text-[#C6FF00] glow-lemon">image</span> pour accélérer.
+              Transformez votre <span className="text-[#C6FF00] glow-lemon">image</span> en levier de croissance.
             </h1>
+            
             <p className="text-xl text-[#A8B3C7] mb-10 max-w-lg leading-relaxed font-medium">
-              Dans un contexte économique exigeant, les PME qui structurent leur image gagnent en crédibilité et en performance réelle.
+              Une identité visuelle floue freine votre développement commercial. Nous structurons votre présence digitale pour transformer vos visiteurs en clients qualifiés.
             </p>
+            
             <ul className="space-y-4 mb-10">
               {[
-                "Image professionnelle claire",
-                "Site internet orienté conversion",
-                "Photographie valorisante",
-                "Résultats mesurables"
-              ].map((item) => (
-                <li key={item} className="flex items-center gap-3 text-white/90 font-medium">
-                  <CheckCircle2 className="text-[#C6FF00]" size={20} />
-                  <span>{item}</span>
+                { label: "Identité de marque par votre graphiste Haute-Loire", icon: CheckCircle2 },
+                { label: "Création site internet Haute-Loire orienté conversion", icon: CheckCircle2 },
+                { label: "Reportage par un photographe professionnel Haute-Loire", icon: CheckCircle2 },
+                { label: "Stratégie locale avec votre studio digital Haute-Loire", icon: CheckCircle2 }
+              ].map((item, idx) => (
+                <li key={idx} className="flex items-center gap-3 text-white/90 font-medium">
+                  <item.icon className="text-[#C6FF00]" size={20} />
+                  <span>{item.label}</span>
                 </li>
               ))}
             </ul>
+            
             <div className="flex flex-wrap gap-5">
               <Button size="lg" className="bg-[#C6FF00] text-[#05070B] hover:bg-[#C6FF00]/90 rounded-2xl px-10 py-8 text-xl font-bold h-auto transition-all hover:scale-105 hover:-translate-y-1 shadow-[0_10px_30px_rgba(198,255,0,0.35)]" asChild>
-                <Link href="/contact">Structurer mon projet</Link>
+                <Link href="/contact">Démarrer mon projet</Link>
               </Button>
               <Button size="lg" variant="outline" className="border-[#C6FF00] text-[#C6FF00] hover:bg-[#C6FF00]/10 rounded-2xl px-10 py-8 text-xl font-bold h-auto transition-all" asChild>
-                <Link href="/realisations">Nos réalisations</Link>
+                <Link href="/realisations">Voir nos résultats</Link>
               </Button>
             </div>
+
+            <p className="mt-8 text-white/40 text-sm font-medium italic border-l-2 border-[#C6FF00]/30 pl-4">
+              Partenaire stratégique des PME locales — Haute-Loire (43).
+            </p>
           </div>
           
           <div className="relative animate-reveal [animation-delay:400ms] hidden lg:block">
@@ -55,7 +67,7 @@ export default function Home() {
             {/* Float Element */}
             <div className="absolute -bottom-8 -left-8 bg-[#0E1422] border border-[#C6FF00]/30 p-8 rounded-2xl shadow-2xl animate-bounce-slow">
               <p className="text-[#C6FF00] font-headline font-bold text-3xl">+150%</p>
-              <p className="text-white/60 text-xs font-bold uppercase tracking-wider">Conversion</p>
+              <p className="text-white/60 text-xs font-bold uppercase tracking-wider">Conversion moyenne</p>
             </div>
           </div>
         </div>
