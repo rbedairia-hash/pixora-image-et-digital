@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "branding-hero",
+      "description": "Composition visuelle identité de marque",
+      "imageUrl": "https://picsum.photos/seed/pix-branding-hero/1200/600",
+      "imageHint": "brand guidelines"
+    },
+    {
+      "id": "web-hero",
+      "description": "Interface web design premium",
+      "imageUrl": "https://picsum.photos/seed/pix-web-hero/1200/600",
+      "imageHint": "web interface"
+    },
+    {
+      "id": "photo-hero",
+      "description": "Photographie corporate studio",
+      "imageUrl": "https://picsum.photos/seed/pix-photo-hero/1200/600",
+      "imageHint": "photography studio"
+    },
+    {
+      "id": "studio-team",
+      "description": "Portrait équipe studio créatif",
+      "imageUrl": "https://picsum.photos/seed/pix-studio-team/800/1000",
+      "imageHint": "creative team"
+    }
+  ]
 }
