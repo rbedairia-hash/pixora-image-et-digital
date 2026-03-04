@@ -14,7 +14,7 @@ export function Carousel3D() {
     if (isHovered) return;
     const interval = setInterval(() => {
       setActiveIndex((prev) => (prev + 1) % PROJECTS.length);
-    }, 12000);
+    }, 10000); // 10s auto rotation
     return () => clearInterval(interval);
   }, [isHovered]);
 
@@ -24,12 +24,12 @@ export function Carousel3D() {
   return (
     <div className="relative w-full max-w-7xl mx-auto py-10 px-4">
       <div 
-        className="relative h-[500px] md:h-[650px] w-full flex items-center justify-center perspective-[1500px] overflow-visible"
+        className="relative h-[500px] md:h-[650px] w-full flex items-center justify-center perspective-[1600px] overflow-visible"
         onMouseEnter={() => setIsHovered(true)}
         onMouseLeave={() => setIsHovered(false)}
       >
-        {/* Luminous Base Glow */}
-        <div className="absolute bottom-[5%] left-1/2 -translate-x-1/2 w-[80%] h-16 carousel-base-glow blur-3xl rounded-[100%] z-0 pointer-events-none" />
+        {/* Luminous Base Glow - Halo circulaire sous le carousel */}
+        <div className="absolute bottom-[5%] left-1/2 -translate-x-1/2 w-[80%] h-16 carousel-base-glow blur-3xl rounded-[100%] z-0 pointer-events-none opacity-60" />
 
         <div className="relative w-full h-full flex items-center justify-center">
           {PROJECTS.map((project, index) => {
@@ -46,10 +46,10 @@ export function Carousel3D() {
                   "absolute w-[340px] md:w-[600px] aspect-[16/10] rounded-2xl overflow-hidden transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] cursor-pointer group",
                   isActive 
                     ? "z-40 opacity-100 border border-[#C6FF00]/40 shadow-[0_0_50px_rgba(198,255,0,0.25)]" 
-                    : "z-20 opacity-60 grayscale-[0.2] blur-[0.8px]"
+                    : "z-20 opacity-60 grayscale-[0.2] blur-[1px]"
                 )}
                 style={{
-                  transform: `translateX(${diff * 55}%) rotateY(${diff * -30}deg) scale(${isActive ? 1 : 0.82})`,
+                  transform: `translateX(${diff * 55}%) rotateY(${diff * -32}deg) scale(${isActive ? 1 : 0.8})`,
                   zIndex: 40 - Math.abs(diff),
                 }}
                 onClick={() => setActiveIndex(index)}
