@@ -46,7 +46,7 @@ export function Carousel3D() {
                   "absolute w-[340px] md:w-[600px] aspect-[16/10] rounded-2xl overflow-hidden transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] cursor-pointer group",
                   isActive 
                     ? "z-40 opacity-100 border border-[#C6FF00]/40 shadow-[0_0_50px_rgba(198,255,0,0.25)]" 
-                    : "z-20 opacity-65 grayscale-[0.2] blur-[0.8px]"
+                    : "z-20 opacity-60 grayscale-[0.2] blur-[0.8px]"
                 )}
                 style={{
                   transform: `translateX(${diff * 55}%) rotateY(${diff * -30}deg) scale(${isActive ? 1 : 0.82})`,

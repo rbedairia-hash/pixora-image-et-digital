@@ -33,6 +33,9 @@
   }
   body {
     @apply bg-[#05070B] text-white font-body antialiased selection:bg-[#C6FF00] selection:text-[#05070B];
+    background-image: 
+      radial-gradient(circle at 50% -20%, rgba(198,255,0,0.05), transparent 50%),
+      url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.02'/%3E%3C/svg%3E");
   }
 }
 
@@ -54,7 +57,7 @@
 }
 
 .surface-card:hover {
-  @apply border-[#C6FF00]/40 -translate-y-1;
+  @apply border-[#C6FF00]/40 -translate-y-1 scale-[1.03];
   box-shadow: 0 0 30px rgba(198,255,0,0.12);
 }
 
@@ -75,7 +78,7 @@
 }
 
 .glow-lemon {
-  filter: drop-shadow(0 0 10px rgba(198,255,0,0.3));
+  text-shadow: 0 0 14px rgba(198,255,0,0.35);
 }
 
 /* Animations */
@@ -105,5 +108,5 @@
 
 /* Carousel 3D Base */
 .carousel-base-glow {
-  background: radial-gradient(circle, rgba(198,255,0,0.2), transparent 70%);
+  background: radial-gradient(circle, rgba(198,255,0,0.22), transparent 70%);
 }

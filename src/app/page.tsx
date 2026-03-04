@@ -3,7 +3,7 @@ import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { SectionHeader } from '@/components/ui/section-header';
 import { Carousel3D } from '@/components/home/Carousel3D';
-import { CheckCircle2, TrendingUp, ShieldCheck, Target, MapPin, Sparkles, Zap } from 'lucide-react';
+import { CheckCircle2, TrendingUp, ShieldCheck, Target } from 'lucide-react';
 
 export default function Home() {
   return (
