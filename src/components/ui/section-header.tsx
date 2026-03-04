@@ -9,16 +9,16 @@ interface SectionHeaderProps {
 
 export function SectionHeader({ title, subtitle, className, centered = false }: SectionHeaderProps) {
   return (
-    <div className={cn("mb-12 md:mb-16", centered && "text-center mx-auto max-w-2xl", className)}>
-      <h2 className="text-3xl md:text-4xl lg:text-5xl font-headline font-bold text-white mb-6 leading-tight">
+    <div className={cn("mb-16 md:mb-20", centered && "text-center mx-auto max-w-3xl", className)}>
+      <h2 className="text-4xl md:text-5xl lg:text-7xl font-headline font-bold text-white mb-8 leading-[1.1] tracking-tight">
         {title}
       </h2>
       {subtitle && (
-        <p className="text-lg md:text-xl text-[#A8B3C7] leading-relaxed">
+        <p className="text-lg md:text-xl text-[#A8B3C7] leading-relaxed font-medium">
           {subtitle}
         </p>
       )}
-      <div className={cn("h-1 w-20 bg-[#C6FF00] mt-8 rounded-full", centered && "mx-auto")} />
+      <div className={cn("h-1.5 w-24 bg-[#C6FF00] mt-10 rounded-full shadow-[0_0_10px_rgba(198,255,0,0.5)]", centered && "mx-auto")} />
     </div>
   );
 }

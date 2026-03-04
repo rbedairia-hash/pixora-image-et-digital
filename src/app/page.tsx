@@ -9,18 +9,14 @@ export default function Home() {
   return (
     <div className="flex flex-col gap-0">
       {/* HERO SECTION */}
-      <section className="relative min-h-[90vh] flex items-center px-6 lg:px-12 py-20 overflow-hidden">
-        {/* Abstract Background Elements */}
-        <div className="absolute top-1/4 right-0 w-[500px] h-[500px] bg-[#C6FF00]/5 rounded-full blur-[120px] -z-10" />
-        <div className="absolute bottom-1/4 left-0 w-[400px] h-[400px] bg-[#0A0F1F] rounded-full blur-[100px] -z-10" />
-        
+      <section className="relative min-h-[95vh] flex items-center px-6 lg:px-12 py-20 overflow-hidden premium-bg-hero">
         <div className="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <div className="animate-reveal [animation-delay:200ms]">
-            <h1 className="text-5xl md:text-6xl lg:text-7xl font-headline font-bold text-white mb-8 leading-[1.1]">
-              Structurer votre <span className="text-[#C6FF00]">image</span> pour accélérer votre croissance locale.
+            <h1 className="text-6xl md:text-7xl lg:text-8xl font-headline font-bold text-white mb-8 leading-[1.05] tracking-tight">
+              Structurer votre <span className="text-[#C6FF00] glow-lemon">image</span> pour accélérer.
             </h1>
-            <p className="text-xl text-[#A8B3C7] mb-10 max-w-lg leading-relaxed">
-              Dans un contexte économique exigeant en Haute-Loire, les PME qui structurent leur image gagnent en crédibilité, en visibilité et en performance.
+            <p className="text-xl text-[#A8B3C7] mb-10 max-w-lg leading-relaxed font-medium">
+              Dans un contexte économique exigeant, les PME qui structurent leur image gagnent en crédibilité et en performance réelle.
             </p>
             <ul className="space-y-4 mb-10">
               {[
@@ -29,24 +25,24 @@ export default function Home() {
                 "Photographie valorisante",
                 "Résultats mesurables"
               ].map((item) => (
-                <li key={item} className="flex items-center gap-3 text-white/90">
+                <li key={item} className="flex items-center gap-3 text-white/90 font-medium">
                   <CheckCircle2 className="text-[#C6FF00]" size={20} />
                   <span>{item}</span>
                 </li>
               ))}
             </ul>
-            <div className="flex flex-wrap gap-4">
-              <Button size="lg" className="bg-[#C6FF00] text-[#05070B] hover:bg-[#C6FF00]/90 rounded-xl px-8 py-7 text-lg font-semibold h-auto" asChild>
+            <div className="flex flex-wrap gap-5">
+              <Button size="lg" className="bg-[#C6FF00] text-[#05070B] hover:bg-[#C6FF00]/90 rounded-2xl px-10 py-8 text-xl font-bold h-auto transition-all hover:scale-105 hover:-translate-y-1 shadow-[0_10px_30px_rgba(198,255,0,0.35)]" asChild>
                 <Link href="/contact">Structurer mon projet</Link>
               </Button>
-              <Button size="lg" variant="outline" className="border-[#C6FF00] text-[#C6FF00] hover:bg-[#C6FF00]/10 rounded-xl px-8 py-7 text-lg font-semibold h-auto" asChild>
+              <Button size="lg" variant="outline" className="border-[#C6FF00] text-[#C6FF00] hover:bg-[#C6FF00]/10 rounded-2xl px-10 py-8 text-xl font-bold h-auto transition-all" asChild>
                 <Link href="/realisations">Nos réalisations</Link>
               </Button>
             </div>
           </div>
           
           <div className="relative animate-reveal [animation-delay:400ms] hidden lg:block">
-            <div className="relative aspect-[4/3] rounded-2xl overflow-hidden border border-white/10 premium-shadow">
+            <div className="relative aspect-[4/3] luminous-frame">
               <Image 
                 src="https://picsum.photos/seed/pixora-hero/1200/900" 
                 alt="Studio Pixora Mockup"
@@ -57,21 +53,22 @@ export default function Home() {
               <div className="absolute inset-0 bg-gradient-to-tr from-[#05070B]/40 to-transparent" />
             </div>
             {/* Float Element */}
-            <div className="absolute -bottom-6 -left-6 bg-[#0E1422] border border-[#C6FF00]/20 p-6 rounded-xl premium-shadow animate-bounce-slow">
-              <p className="text-[#C6FF00] font-headline font-bold text-2xl">+150%</p>
-              <p className="text-white/60 text-xs">Lead Conversion Rate</p>
+            <div className="absolute -bottom-8 -left-8 bg-[#0E1422] border border-[#C6FF00]/30 p-8 rounded-2xl shadow-2xl animate-bounce-slow">
+              <p className="text-[#C6FF00] font-headline font-bold text-3xl">+150%</p>
+              <p className="text-white/60 text-xs font-bold uppercase tracking-wider">Conversion</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* PROBLÉMATIQUE */}
-      <section className="bg-[#0A0F1F] py-24 px-6 lg:px-12">
+      <section className="bg-[#0A0F1F] py-32 px-6 lg:px-12 relative overflow-hidden">
+        <div className="absolute top-0 right-0 w-full h-px bg-gradient-to-r from-transparent via-[#C6FF00]/20 to-transparent" />
         <div className="max-w-7xl mx-auto">
-          <div className="max-w-3xl mb-16">
+          <div className="max-w-3xl mb-20">
             <SectionHeader 
-              title="Pourquoi votre image vous freine peut-être aujourd'hui." 
-              subtitle="Dans un environnement économique tendu, chaque détail compte. Une identité floue, un site obsolète ou une communication incohérente peuvent ralentir votre développement. Les PME locales ont besoin d'une image structurée, cohérente et performante."
+              title="Pourquoi votre image vous freine peut-être." 
+              subtitle="Une identité floue ou une communication incohérente ralentissent votre développement. Les PME locales ont besoin de structure."
             />
           </div>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -80,12 +77,12 @@ export default function Home() {
               { title: "Clarté", icon: Target, desc: "Un message simple et efficace pour une compréhension immédiate." },
               { title: "Conversion", icon: TrendingUp, desc: "Transformez vos visiteurs en clients actifs." }
             ].map((item) => (
-              <div key={item.title} className="p-8 surface-card flex flex-col items-start gap-4 hover:border-[#C6FF00]/30 transition-all group">
-                <div className="p-3 rounded-lg bg-[#05070B] border border-white/5 group-hover:border-[#C6FF00]/50 transition-colors">
-                  <item.icon className="text-[#C6FF00]" size={28} />
+              <div key={item.title} className="p-10 surface-card flex flex-col items-start gap-6 group">
+                <div className="p-4 rounded-xl bg-[#05070B] border border-white/5 group-hover:border-[#C6FF00]/50 transition-colors">
+                  <item.icon className="text-[#C6FF00]" size={32} />
                 </div>
-                <h3 className="text-xl font-headline font-bold text-white">{item.title}</h3>
-                <p className="text-[#A8B3C7]">{item.desc}</p>
+                <h3 className="text-2xl font-headline font-bold text-white">{item.title}</h3>
+                <p className="text-[#A8B3C7] leading-relaxed font-medium">{item.desc}</p>
               </div>
             ))}
           </div>
@@ -93,47 +90,48 @@ export default function Home() {
       </section>
 
       {/* EXPERTISES */}
-      <section className="py-24 px-6 lg:px-12 bg-[#05070B]">
+      <section className="py-32 px-6 lg:px-12 bg-[#05070B] relative">
+        <div className="absolute bottom-0 left-0 w-64 h-64 bg-blue-600/5 blur-[120px] rounded-full" />
         <div className="max-w-7xl mx-auto">
           <SectionHeader 
-            title="Des expertises au service de votre performance." 
+            title="Expertises & Performance." 
             centered
           />
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-3 gap-10">
             {[
               { 
-                title: "Identité visuelle stratégique", 
+                title: "Identité visuelle", 
                 benefit: "Distinguez-vous avec un système graphique pro et cohérent.",
                 items: ["Logo & Charte", "Supports Print", "Brand Book"]
               },
               { 
-                title: "Sites web performants", 
+                title: "Web Design", 
                 benefit: "Un outil de vente moderne, rapide et optimisé SEO.",
-                items: ["UX/UI Design", "Développement sur-mesure", "Référencement"]
+                items: ["UX/UI Design", "Développement", "Référencement"]
               },
               { 
-                title: "Photographie professionnelle", 
+                title: "Photographie", 
                 benefit: "Humanisez votre image et valorisez vos produits.",
-                items: ["Corporate", "Packshot produit", "Reportage métier"]
+                items: ["Corporate", "Packshot", "Reportage"]
               }
             ].map((expertise) => (
-              <div key={expertise.title} className="surface-card p-10 flex flex-col h-full group">
-                <h3 className="text-2xl font-headline font-bold text-white mb-4 group-hover:text-[#C6FF00] transition-colors">
+              <div key={expertise.title} className="surface-card p-12 flex flex-col h-full group">
+                <h3 className="text-3xl font-headline font-bold text-white mb-6 group-hover:text-[#C6FF00] transition-colors leading-tight">
                   {expertise.title}
                 </h3>
-                <p className="text-[#A8B3C7] mb-8 flex-grow">
+                <p className="text-[#A8B3C7] mb-10 flex-grow font-medium text-lg leading-relaxed">
                   {expertise.benefit}
                 </p>
-                <ul className="space-y-3 mb-10">
+                <ul className="space-y-4 mb-12">
                   {expertise.items.map(i => (
-                    <li key={i} className="text-sm text-white/60 flex items-center gap-2">
-                      <div className="w-1.5 h-1.5 rounded-full bg-[#C6FF00]" />
+                    <li key={i} className="text-white/60 flex items-center gap-3 font-medium">
+                      <div className="w-2 h-2 rounded-full bg-[#C6FF00]" />
                       {i}
                     </li>
                   ))}
                 </ul>
-                <Button variant="outline" className="w-full border-[#C6FF00]/20 hover:border-[#C6FF00] text-[#C6FF00] group-hover:bg-[#C6FF00]/5" asChild>
-                  <Link href="/services">Voir le service</Link>
+                <Button variant="outline" className="w-full border-[#C6FF00]/30 hover:border-[#C6FF00] text-[#C6FF00] py-6 text-lg font-bold rounded-xl group-hover:bg-[#C6FF00]/10" asChild>
+                  <Link href="/services">Découvrir l'expertise</Link>
                 </Button>
               </div>
             ))}
@@ -141,89 +139,34 @@ export default function Home() {
         </div>
       </section>
 
-      {/* MÉTHODE */}
-      <section className="bg-[#0A0F1F] py-24 px-6 lg:px-12">
-        <div className="max-w-7xl mx-auto">
-          <SectionHeader 
-            title="Une méthode structurée orientée résultats." 
-            subtitle="Nous avons conçu un processus rigoureux pour sécuriser chaque étape de votre projet digital."
-          />
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {[
-              { step: "01", title: "Audit & diagnostic", desc: "Analyse de votre existant et identification des leviers de croissance." },
-              { step: "02", title: "Stratégie & architecture", desc: "Planification des interfaces et de la narration de votre marque." },
-              { step: "03", title: "Production maîtrisée", desc: "Design et développement avec des standards de qualité premium." },
-              { step: "04", title: "Déploiement & optimisation", desc: "Mise en ligne et suivi des performances en continu." }
-            ].map((s) => (
-              <div key={s.step} className="relative pt-12">
-                <span className="absolute top-0 left-0 text-5xl font-headline font-black text-[#C6FF00]/10">{s.step}</span>
-                <h4 className="text-xl font-headline font-bold text-white mb-4 relative z-10">{s.title}</h4>
-                <p className="text-[#A8B3C7] text-sm leading-relaxed">{s.desc}</p>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* ÉTUDES DE CAS */}
-      <section className="py-24 px-6 lg:px-12 bg-[#05070B] overflow-hidden">
+      <section className="py-32 px-6 lg:px-12 bg-[#0A0F1F] overflow-hidden relative">
+        <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full h-px bg-[#C6FF00]/10" />
         <div className="max-w-7xl mx-auto">
           <SectionHeader 
-            title="Des projets concrets. Des résultats mesurables." 
+            title="Projets concrets. Résultats." 
             centered
           />
           <Carousel3D />
-          <div className="text-center mt-12">
-            <Button size="lg" className="bg-[#C6FF00] text-[#05070B] hover:bg-[#C6FF00]/90 rounded-xl px-12" asChild>
+          <div className="text-center mt-20">
+            <Button size="lg" className="bg-[#C6FF00] text-[#05070B] hover:bg-[#C6FF00]/90 rounded-2xl px-16 py-8 text-xl font-bold h-auto shadow-2xl transition-all hover:scale-105" asChild>
               <Link href="/realisations">Voir toutes les réalisations</Link>
             </Button>
           </div>
         </div>
       </section>
 
-      {/* ANCRAGE LOCAL */}
-      <section className="bg-[#0A0F1F] py-24 px-6 lg:px-12 relative">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-          <div>
-            <SectionHeader 
-              title="Un partenaire local. Une vision digitale moderne." 
-              subtitle="Basé en Haute-Loire, PIXORA accompagne les PME locales avec une approche structurée et stratégique, adaptée au territoire."
-            />
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
-              {[
-                { title: "Proximité", icon: MapPin },
-                { title: "Exigence", icon: Sparkles },
-                { title: "Transparence", icon: Zap }
-              ].map(item => (
-                <div key={item.title} className="p-6 surface-card text-center border-none">
-                  <item.icon className="mx-auto text-[#C6FF00] mb-4" size={32} />
-                  <p className="font-headline font-bold text-white uppercase text-xs tracking-widest">{item.title}</p>
-                </div>
-              ))}
-            </div>
-          </div>
-          <div className="relative aspect-video rounded-2xl overflow-hidden grayscale hover:grayscale-0 transition-all duration-700">
-            <Image 
-              src="https://picsum.photos/seed/haute-loire/800/600" 
-              alt="Haute-Loire Business" 
-              fill
-              className="object-cover"
-            />
-            <div className="absolute inset-0 bg-[#C6FF00]/10 mix-blend-overlay" />
-          </div>
-        </div>
-      </section>
-
       {/* CTA FINAL */}
-      <section className="py-24 px-6 lg:px-12 bg-[#C6FF00]">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-4xl md:text-5xl lg:text-6xl font-headline font-bold text-[#05070B] mb-8">
+      <section className="py-32 px-6 lg:px-12 bg-[#C6FF00] relative overflow-hidden">
+        <div className="absolute inset-0 bg-white/5 backdrop-blur-[2px] pointer-events-none" />
+        <div className="max-w-4xl mx-auto text-center relative z-10">
+          <h2 className="text-5xl md:text-6xl lg:text-8xl font-headline font-bold text-[#05070B] mb-10 leading-none">
             Prêt à structurer votre image ?
           </h2>
-          <p className="text-lg text-[#05070B]/80 mb-10 max-w-2xl mx-auto">
-            Parlons de vos enjeux et de la manière dont nous pouvons transformer votre présence digitale pour en faire un levier de croissance concret.
+          <p className="text-2xl text-[#05070B]/70 mb-12 max-w-2xl mx-auto font-medium">
+            Parlons de vos enjeux et transformons votre présence digitale en levier de croissance concret.
           </p>
-          <Button size="lg" className="bg-[#05070B] text-white hover:bg-[#05070B]/90 rounded-xl px-12 py-8 text-xl font-bold h-auto shadow-2xl" asChild>
+          <Button size="lg" className="bg-[#05070B] text-white hover:bg-[#05070B]/90 rounded-2xl px-16 py-8 text-2xl font-bold h-auto shadow-[0_20px_50px_rgba(0,0,0,0.3)] transition-all hover:scale-105" asChild>
             <Link href="/contact">Démarrer mon projet</Link>
           </Button>
         </div>
